@@ -1,0 +1,203 @@
+/* TEXT FORMATTING */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+}
+
+/* Heading with text formatting + margin */
+#main-heading {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Paragraph styling with margin and padding */
+p {
+    font-size: 18px;
+    color: #003366;
+    margin: 15px 0;
+    padding: 8px;
+}
+
+/* Background color + border + padding + margin */
+.highlight-box {
+    background-color: #f9f2d4;
+    border: 2px solid #d4b56b;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+/* Lists styled with spacing */
+ul, ol {
+    margin-left: 30px;
+    padding: 5px;
+}
+
+/* Links formatting */
+a {
+    color: #0b3d91;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Section headings with border */
+h2 {
+    border-bottom: 2px solid #8faadc;
+    padding-bottom: 6px;
+    margin-top: 25px;
+}
+
+/* Footer styling */
+footer {
+    background-color: #eef3ff;
+    border-top: 2px solid #7d91c7;
+    padding: 15px;
+    margin-top: 35px;
+    text-align: center;
+}
+
+/* FLEXBOX NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* space between logo and menu */
+    align-items: center; /* vertically center items */
+    background-color: #1a2a55;
+    padding: 15px 25px;
+}
+
+/* Logo styling */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Navigation links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px; /* spacing between menu items */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+}
+
+/* RESPONSIVE NAVBAR FOR SMALL SCREENS */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column; /* stack items */
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 10px;
+    }
+}
+
+/* DEFAULT (Desktop-first styling is already applied in your CSS) */
+
+
+/* 📱 MOBILE DEVICES (max-width: 600px) */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    img {
+        width: 90%;       /* makes image scale to screen */
+        height: auto;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    .highlight-box {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    ol, ul {
+        padding-left: 20px;
+        font-size: 15px;
+    }
+}
+
+
+/* 📲 TABLETS (600px – 900px) */
+@media (min-width: 600px) and (max-width: 900px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    img {
+        width: 70%;
+        height: auto;
+    }
+
+    .highlight-box {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    ol, ul {
+        font-size: 17px;
+    }
+}
+
+
+/* LARGE DESKTOP SCREENS (900px and above) */
+@media (min-width: 900px) {
+
+    body {
+        max-width: 1000px;
+        margin: auto; /* centers content */
+    }
+
+    img {
+        width: 450px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+}
+
+/* Base styling */
+.container {
+    max-width: 1000px;   /* prevents content from stretching too wide */
+    min-width: 280px;    /* prevents layout from breaking on tiny screens */
+    margin: auto;
+    padding: 15px;
+}
+
+/* Responsive Image */
+.responsive-image {
+    max-width: 100%;     /* scales image down on small screens */
+    height: auto;
+    min-width: 200px;    /* keeps image readable */
+}
+
+/* Responsive text area */
+.responsive-text {
+    max-width: 90%;
+    min-width: 250px;
+    margin: auto;
+    font-size: 18px;
+}
